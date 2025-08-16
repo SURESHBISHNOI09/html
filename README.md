@@ -1,6 +1,5 @@
 # HTML
-# just for fun
-# Just for study or revision of basic HTML 
+# Just for study or Fun or revision of basic HTML 
 <!DOCTYPE html>
 <html lang="en">
 <head>
